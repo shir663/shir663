@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img" aria-labelledby="title">
+<title id="title">B Mubashshir Alam Khan | Data science, machine learning and business intelligence</title>
+<defs>
+<linearGradient id="night" x2="1" y2=".35">
+<stop stop-color="#0a192e"/><stop offset="1" stop-color="#10344a"/>
+</linearGradient>
+<linearGradient id="mesh"><stop stop-color="#58afff" stop-opacity="0"/><stop offset=".32" stop-color="#68abff"/><stop offset="1" stop-color="#52f1c1"/></linearGradient>
+<clipPath id="clip"><rect width="960" height="200" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="960" height="200" fill="url(#night)"/>
+<g fill="none" stroke="url(#mesh)" stroke-width="1.7">
+<path d="M575 71 C680 229 707 -48 797 42 S914 152 1000 24" opacity="0.40"/>
+<path d="M575 75 C680 221 707 -42 797 46 S914 158 1000 27" opacity="0.44"/>
+<path d="M575 79 C680 213 707 -36 797 50 S914 164 1000 30" opacity="0.47"/>
+<path d="M575 83 C680 205 707 -30 797 54 S914 170 1000 33" opacity="0.51"/>
+<path d="M575 87 C680 197 707 -24 797 58 S914 176 1000 36" opacity="0.54"/>
+<path d="M575 91 C680 189 707 -18 797 62 S914 182 1000 39" opacity="0.58"/>
+<path d="M575 95 C680 181 707 -12 797 66 S914 188 1000 42" opacity="0.61"/>
+<path d="M575 99 C680 173 707 -6 797 70 S914 194 1000 45" opacity="0.65"/>
+<path d="M575 103 C680 165 707 0 797 74 S914 200 1000 48" opacity="0.68"/>
+<path d="M575 107 C680 157 707 6 797 78 S914 206 1000 51" opacity="0.72"/>
+<path d="M575 111 C680 149 707 12 797 82 S914 212 1000 54" opacity="0.75"/>
+<path d="M575 115 C680 141 707 18 797 86 S914 218 1000 57" opacity="0.79"/>
+<path d="M575 119 C680 133 707 24 797 90 S914 224 1000 60" opacity="0.82"/>
+<path d="M575 123 C680 125 707 30 797 94 S914 230 1000 63" opacity="0.86"/>
+<path d="M575 127 C680 117 707 36 797 98 S914 236 1000 66" opacity="0.89"/>
+<path d="M575 131 C680 109 707 42 797 102 S914 242 1000 69" opacity="0.93"/>
+<path d="M575 135 C680 101 707 48 797 106 S914 248 1000 72" opacity="0.96"/>
+</g>
+<g font-family="Segoe UI,Arial,Helvetica,sans-serif">
+<path d="M42 46h35" stroke-width="3" stroke-linecap="round" stroke="#68e5cc"/>
+<text x="92" y="51" font-size="15" font-weight="700" fill="#76ead8" letter-spacing="3.5">DATA SCIENCE</text>
+<text x="39" y="112" font-size="43" font-weight="700" fill="#ffffff" letter-spacing="-1.3">B Mubashshir Alam Khan</text>
+<text x="42" y="156" font-size="20" fill="#ccdeee">Machine learning   ·   Forecasting   ·   Business intelligence</text>
+</g></g></svg>
