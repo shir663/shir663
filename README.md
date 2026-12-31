@@ -1,12 +1,28 @@
-![B Mubashshir Alam Khan · Data science, machine learning and business intelligence](./portfolio.svg)
+![B Mubashshir Alam Khan · AI Engineering](./portfolio.svg)
 
-[LinkedIn](https://www.linkedin.com/in/b-mubashshir-alam-khan-465b5a337/) · [Projects](https://github.com/shir663?tab=repositories) · [Dashboard demo ↓](https://github.com/shir663/ChurnLab/raw/refs/heads/main/ChurnLab.html)
+[Portfolio](https://shir663.github.io/) · [Interactive AI lab](https://shir663.github.io/#lab) · [LinkedIn](https://www.linkedin.com/in/b-mubashshir-alam-khan-465b5a337/) · [All repositories](https://github.com/shir663?tab=repositories)
 
-I use data to answer practical questions. Which customers should a retention team contact first? How much stock should a planner order? Where do invoices fall short of contract terms?
+I build AI applications with an emphasis on retrieval, model evaluation and deployment. I’m interested in forward deployed AI engineering, especially where I can work with users to turn a recurring decision into a tool they can test.
 
-My projects combine **Python, SQL and Power BI** with offline dashboards, reproducible code and tests. I document how I evaluate each model and where it can fail.
+## AI engineering lab
 
-## Featured project · [ChurnLab](https://github.com/shir663/ChurnLab)
+Three projects explore decisions in video production, from checking a brief to measuring how audiences respond. The data is simulated. Each demo runs in the browser.
+
+| Project | Engineering question | Try it |
+|---|---|---|
+| [TraceDesk](https://github.com/shir663/TraceDesk) | Can a LangGraph retrieval agent tell when to quote a rule, ask for clarification or escalate? Includes a LangChain adapter for a local LLM. | [Replay questions](https://shir663.github.io/?demo=TraceDesk#lab) |
+| [FramePulse](https://github.com/shir663/FramePulse) | How do editing choices affect simulated completion? A two-hidden-layer network trained in Rust achieved a Brier score of 0.20031 against a 0.24962 baseline. | [Adjust an edit](https://shir663.github.io/?demo=FramePulse#lab) |
+| [LakeRelay](https://github.com/shir663/LakeRelay) | Which plays count after retries and internal previews? A Delta Lake pipeline with optional Apache Kafka, Azure Databricks Spark and Lakebase paths. | [Compare cuts](https://shir663.github.io/?demo=LakeRelay#lab) |
+
+**AI execution** · Agentic AI, RAG, LLMs, LangChain, LangGraph, MCP, model evaluation, Python, Rust, FastAPI and Docker.
+
+**Business and creative work** · Business intelligence systems, SQL, Power BI, video editing, content creation, campaign strategy and multilingual communication.
+
+## [Arbor](https://github.com/shir663/Arbor) · AI job matching
+
+A guide with source-linked answers, local résumé parsing, MCP search and an explanation for each job match.
+
+## Retention modeling · [ChurnLab](https://github.com/shir663/ChurnLab)
 
 A retention team can contact only one customer in ten. On the IBM telecom test set, **106 of the 141 highest-risk customers churned**. That’s 75.2% of the shortlist, compared with 26.5% of all test accounts. The remaining 268 churners fell outside the shortlist.
 
